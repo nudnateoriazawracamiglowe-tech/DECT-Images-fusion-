@@ -15,9 +15,9 @@ The objective is to investigate image fusion methods and evaluate their ability 
 
 ## Dataset
 
-The dataset consists of TIFF image slices organized into separate directories according to the acquisition energy.
+The dataset consists of TIFF image slices of a pig leg organized into separate directories according to the acquisition energy.
 
-The original image data are not included in this repository due to their size.
+The original image data are not included in this repository due to their size. Images aquired by myself for the thesis specifically 
 
 ## Repository Structure
 
