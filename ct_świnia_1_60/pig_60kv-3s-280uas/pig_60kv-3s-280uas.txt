@@ -1,0 +1,65 @@
+[General_Info]
+software version = 9999.9.9
+path_to_data = C:/Projections/pig_60kv-3s-280uas/pig_60kv-3s-280uas_AxialCT.config
+
+[Detektor_Info]
+pixel_size = 0.01
+num_px_u = 1985
+num_px_v = 2480
+
+[ROI]
+roi_posx = 0
+roi_posy = 0
+roi_posz = 0
+roi_sizex = 1986
+roi_sizey = 2480
+roi_sizez = 1986
+
+[VolumeData]
+volume_rotation_y [degree] = 0.0
+volume_rotation_x [degree] = 0.0
+volume_rotation_z [degree] = -0.0
+voxel_size = 0.004600025724235104
+
+[Proj_Filters]
+median_filter_size = 0
+gauss_filter_size = 0.5
+
+[Ringfilter_Settings]
+ring_partial_delta = 0.01
+ring_partial_size = 0
+ring_a_size = 0
+ring_b_size = 0
+
+[Reconstruction_Settings]
+sod = 23.994000000002238
+sdd = 52.16099999999433
+freeray = None
+fdk_filter = hamming
+roi_filter = 0
+img_binning = 1
+
+[BHC_Values]
+bhc_height = 1240
+bhc_cupping_value = 0.0
+bhs_height = 1240
+bhc_streak_value = 0.0
+bhc_streak_thl_value = 0.0
+starvation_value = 0.0
+
+[GC_Values]
+cs_height = 1240
+rotation_axis_offset = -0.013595
+tilt height 1 = 685
+tilt height 2 = 1860
+rotation_axis_tilt [degree] = 0.048
+rotation_axis_slant [degree] = 0.0
+drift_x = 0.0
+drift_y = 0.0
+drift_z = 0.0
+
+[Final_Image_Settings]
+save_path = C:/Reconstractions/pig_60kv-3s-280uas/pig_60kv-3s-280uas_%04d.tif
+min = -0.6792114
+max = 1.5354764
+
